@@ -1,0 +1,16 @@
+# CIFAR-10 dataset
+data/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained PyTorch models
+*.pth
+*.pt
